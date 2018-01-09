@@ -1,0 +1,1 @@
+คลิกที่ Checkbox เพื่อเปลี่ยนสถานะของ todo ไปมาระหว่าง Active กับ  Completed
